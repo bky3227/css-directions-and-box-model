@@ -1,1 +1,28 @@
-/* Start coding here */
+body {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .lightgray {
+    border: 16px solid lightgrey; 
+  }
+  .black {
+    border: 16px solid black; 
+  }
+
+  .crimson {
+    border: 24px solid crimson; 
+  }
+  
+  .khaki {
+    background-color: khaki;  
+    height:500px;
+  }
+  
+  h1 {
+    text-align: center;
+    font-size: 72px;
+    margin-top: 0px;      
+    color: black;
+  }
+  

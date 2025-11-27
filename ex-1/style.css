@@ -1,1 +1,71 @@
-/* Start coding here */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+    
+}
+.container{
+    width: 1433px;
+    height: 1084px;
+}
+.nav-bar{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 1433px;
+    height: 120px;
+    /* border: 5px solid red; */
+    background-color: #92AABD;
+}
+.nav-text{
+    font-family: 'Sarabun', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #183B56;
+    margin-left: 55px;
+    
+}
+
+.card-1{
+    width:536px;
+    height:321px ;
+    border: 3px solid #183B56;
+    border-radius: 3px;
+    background-color: #E4E9ED;
+    margin-top: 55px;
+    margin-left: 55px;
+}
+.card-2{
+    width:536px;
+    height:321px ;
+    border: 3px solid #183B56;
+    border-radius: 3px;
+    background-color: #E4E9ED;
+    margin-top: 55px;
+    margin-left: 55px;
+}
+.centen-text1{
+    font-family: 'Sarabun', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 30px;
+    margin-left: 24px;
+    color: #183B56;
+}
+img{
+    width: 404.7457580566406;
+    height: 120px;
+    margin-left: 25px;
+    margin-top: 15px;
+    border: 2px solid #AAAAAA;
+}
+
+.centen-text2{
+    width: 488px;
+    height: 124px;
+    font-family: Redacted Script;
+    font-size: 16px;
+    font-weight: 400;
+    margin-left: 25px;
+}
