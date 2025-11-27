@@ -13,43 +13,46 @@
     background-color: #92aabd;
  }
 
- .name-page {
+ .page-header {
     color: #183B56;
     margin-left: 55px;
+    font-family: Sarabun;
  }
 
 .blog-container {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 51px;
     padding-top: 50px;
     padding-left: 55px;
+    gap: 51px;
  }
 
- .blog-list {
+.blog-list {
     width: 536px;
     height: 321px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
     color: #183B56;
     border: 3px solid #183B56;
  }
 
 .head-blog {
+    font-family: Sarabun;
     width: 400px;
     height: 26px;
-    font-size: 24px;
+    font-size: 1.5rem;
     margin-top: 30px;
     margin-left: 24px;
  }
 
 img {
-    margin-top: 20px;
+    width: 404.75px;
+    height: 120px;
     margin-left: 25px;
 }
 
 p {
     font-family: Redacted Script;
-    margin-top: 20px;
     margin-left: 24px;
 }
